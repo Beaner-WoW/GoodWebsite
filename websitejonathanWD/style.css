@@ -1,0 +1,114 @@
+body{
+    margin:0px;
+    background-image: url(wall5.avif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+
+
+main{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+
+
+
+h1{
+    text-align: center;
+    color: hsl(190, 95%, 21%);
+    font-style: italic;
+    text-transform: capitalize;
+    
+
+}
+
+
+
+
+.navbar ul{
+    list-style-type: none;
+    background-color: hsl(190, 96%, 21%);
+    padding: 0px;
+    margin: 0px;
+    overflow:hidden;
+
+    
+}
+
+
+
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    padding: 15px;
+    display: block;
+    text-align:center;
+    margin: 25px;
+}
+
+
+
+
+.navbar a:hover{
+    background-color: hsl(282, 97%, 14%);
+    
+    
+}
+
+
+
+
+.navbar li{
+    float: left;
+
+}
+
+
+
+
+.textp{
+text-align: center;
+
+}
+
+
+
+.gallery{
+    display: inline-block;
+    border: 3px solid hsl(190, 96%, 21%);
+    margin: 100px;
+    width: 255px;
+    height: 480px;
+    
+}
+
+.gallery .description{
+    padding: 10px;
+    text-align: center;
+    
+    
+    
+    
+    
+
+}
+
+.gallery:hover{
+    border: 6px solid hsl(282, 97%, 14%);
+}
+
+.gallery img{
+    width: 255px; 
+    height:auto;
+}
+
+.ilist{
+    font-size: 15px;
+    margin: 30px;
+    text-align: center;
+}
